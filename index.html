@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta name="description" content="大きな仕事を、小さな一歩に。書き出し、分けて、ひとつずつ進める。Mac・iPhone・iPad向けの個人用タスクアプリ。">
+  <meta property="og:title" content="Divide and Conquer — 大きな仕事を、小さな一歩に。">
+  <meta property="og:description" content="書き出す。分ける。ひとつずつ進める。テキストリストから始まるタスクアプリ。">
+  <meta property="og:type" content="website">
+  <title>Divide and Conquer — 大きな仕事を、小さな一歩に。</title>
+  <link rel="icon" type="image/png" href="assets/dac-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main" data-i18n="skip">本文へ移動</a>
+<header class="site-header wrap">
+  <a class="brand" href="index.html" data-local-link aria-label="Divide and Conquer ホーム">Divide and Conquer</a>
+  <nav aria-label="メインナビゲーション" data-i18n-aria="mainNav">
+    <a href="#workflow" data-i18n="navWorkflow">使い方</a>
+    <a href="support.html" data-local-link data-i18n="support">サポート</a>
+    <a href="#download" class="nav-download" data-i18n="navDownload">ダウンロード</a>
+    <a class="language-link" href="?lang=en" lang="en" data-language-switch>EN</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-identity"><img class="hero-icon" src="assets/dac-icon.png" width="80" height="80" alt=""><h1 id="hero-title">Divide and Conquer</h1></div>
+    <p class="hero-tagline" data-i18n="heroTagline">大きな仕事を、小さな一歩に。</p>
+    <p class="hero-copy" data-i18n="heroCopy">書き出し、分けて、ひとつずつ進める。<br>テキストリストから始まる、個人のためのタスクアプリ。</p>
+    <a class="button primary" href="#demo" data-demo-cta data-i18n="tryDemo">リストを体験する</a>
+    <p class="quiet" data-i18n="heroPlatforms">無料 · Mac / iPhone / iPad · 配信準備中</p>
+  </section>
+
+  <section class="demo-section wrap" id="demo" aria-labelledby="demo-heading">
+    <h2 id="demo-heading" class="visually-hidden" tabindex="-1" data-i18n="demoHeading">ブラウザで、リストを試す。</h2>
+    <div class="demo-guide" aria-label="体験するステップ" data-i18n-aria="demoSteps">
+      <div role="tablist" aria-label="使い方のステップ" data-i18n-aria="stepTabs">
+        <button type="button" role="tab" aria-selected="false" aria-controls="demo-panel" id="step-capture" data-step="capture" data-i18n="stepCapture">書き出す</button>
+        <button type="button" role="tab" aria-selected="true" aria-controls="demo-panel" id="step-divide" data-step="divide" data-i18n="stepDivide">分ける</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="demo-panel" id="step-do" data-step="do" data-i18n="stepDo">取り組む</button>
+      </div>
+      <button type="button" class="text-button reset-demo" data-reset-demo data-i18n="resetDemo">最初に戻す ↺</button>
+    </div>
+    <div class="app-window" id="demo-panel" role="tabpanel" aria-labelledby="step-divide">
+      <div class="app-toolbar"><div class="app-date"><span data-i18n="daily">日次</span><span class="toolbar-divider" aria-hidden="true"></span><strong data-i18n="today">今日</strong><span id="demo-date"></span></div><span class="app-list-view"><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M6 4h9M6 9h9M6 14h9M2 4h1M2 9h1M2 14h1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span data-i18n="list">リスト</span></span><button class="command-trigger" type="button" data-open-command><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="7.7" cy="7.7" r="4.6" stroke="currentColor" stroke-width="1.2"/><path d="m11 11 4 4" stroke="currentColor" stroke-width="1.2"/></svg><span data-i18n="searchCommand">検索・コマンド</span><kbd>⌘K</kbd></button></div>
+      <div class="outline-surface"><div class="outline" id="demo-outline" role="list" aria-label="体験用のタスクリスト" data-i18n-aria="demoList"></div><button class="add-task-button" type="button" data-add-task><span aria-hidden="true">＋</span><span data-i18n="addTask">タスクを追加</span></button></div>
+      <div class="app-footer"><button type="button" class="finish-day" data-finish-day><span aria-hidden="true">✓</span><span data-i18n="finishDay">今日を終える</span></button><span class="app-footer-brand" aria-hidden="true">DAC</span></div>
+    </div>
+    <div class="demo-caption"><p data-i18n="demoCaption">ブラウザで試せるサンプルです。Enterで追加、Tabで字下げ。チェックも試せます。入力は保存・送信されず、ページを再読込すると戻ります。</p><p class="demo-announcement" id="demo-announcement" role="status" aria-live="polite"></p></div>
+  </section>
+
+
+  <section class="writing-section wrap" id="workflow" aria-labelledby="writing-title">
+    <h2 id="writing-title" data-i18n="writingTitle">書きながら、整理できる。</h2>
+    <p class="section-lead" data-i18n="writingCopy">大きな仕事の下に、小さな仕事を。<br>思いついた順に書き、動かし、折りたたむ。<br>次の一歩が見えるまで、あなたのペースで。</p>
+    <ul class="keyboard-notes" aria-label="リストの基本操作" data-i18n-aria="keyboardGuide">
+      <li><kbd>Enter</kbd><span data-i18n="keyEnter">次の行へ</span></li>
+      <li><kbd>Tab</kbd><span data-i18n="keyTab">ひとつ深く</span></li>
+      <li><kbd>⇧ Tab</kbd><span data-i18n="keyShiftTab">ひとつ戻す</span></li>
+    </ul>
+  </section>
+
+  <section class="views-section" aria-labelledby="views-title">
+    <div class="wrap">
+      <div class="section-heading">
+        <h2 id="views-title" data-i18n="viewsTitle">同じ仕事を、違う角度から。</h2>
+        <p class="section-lead" data-i18n="viewsCopy">いつもの仕事場は、リスト。<br>見渡すときも、選ぶときも、同じタスクで。</p>
+      </div>
+      <article class="product-story kanban-story">
+        <div class="story-copy"><p class="view-name">Kanban</p><h3 data-i18n="kanbanTitle">仕事の流れを、見渡す。</h3><p data-i18n="kanbanCopy">未着手、進行中、完了。プロジェクトの今がひと目で分かります。カードを開けば、リストで分けた子タスクも、そのまま。</p></div>
+        <figure class="product-figure kanban-figure"><picture><source media="(max-width: 620px)" srcset="assets/kanban-detail-ja.webp" data-product-source="kanban-detail" width="424" height="394"><img src="assets/kanban-ja.webp" data-product-image="kanban" alt="展示会の準備を未着手・進行中・完了で見渡すKanban画面" data-i18n-alt="kanbanAlt" width="1312" height="462" loading="lazy"></picture></figure>
+      </article>
+      <article class="product-story triage-story">
+        <div class="story-copy"><p class="view-name">Triage</p><h3 data-i18n="triageTitle">今日の仕事を選ぶ。</h3><p data-i18n="triageCopy">今やるか、次の期間に回すか。一件ずつ選んだら、リストへ戻って仕事を始める。迷った判断は、あとから戻せます。</p><p class="platform-note" data-i18n="viewsPlatform">Kanban・トリアージ・集中タイマーはMac版の機能です。</p></div>
+        <figure class="product-figure triage-figure"><picture><source media="(max-width: 620px)" srcset="assets/triage-detail-ja.webp" data-product-source="triage-detail" width="1120" height="909"><img src="assets/triage-ja.webp" data-product-image="triage" alt="今日やる仕事と次の期間に回す仕事を一件ずつ選ぶトリアージ画面" data-i18n-alt="triageAlt" width="2304" height="1049" loading="lazy"></picture></figure>
+      </article>
+    </div>
+  </section>
+
+  <section class="intent-section wrap" aria-labelledby="intent-title">
+    <div class="intent-copy"><h2 id="intent-title" data-i18n="intentTitle">明日に回しても、<br>見失わない。</h2><p data-i18n="intentCopy">「いつやる」と「いつまで」は、別々に。今日の仕事に集中しながら、未来へ送った仕事は「あとで」から、いつでも見直せます。</p><a class="inline-link" href="support.html#dates" data-local-link><span data-i18n="datesLink">予定と締切について</span><span aria-hidden="true">→</span></a></div>
+    <div class="day-illustration" aria-label="予定と締切を分ける例" data-i18n-aria="dateExample">
+      <div class="day-caption"><span data-i18n="planned">実行予定</span><span data-i18n="deadline">締切</span></div>
+      <div class="date-example"><span class="date-chip" data-i18n="today">今日</span><span class="example-title" data-i18n="exampleTask1">招待文を書く</span><span class="deadline-chip" data-i18n="tomorrowDue">明日まで</span></div>
+      <div class="date-example later"><span class="date-chip" data-i18n="tomorrow">明日</span><span class="example-title" data-i18n="exampleTask2">プリントを注文する</span><span class="deadline-chip" data-i18n="fridayDue">金曜まで</span></div>
+      <div class="review-cue"><span aria-hidden="true">↶</span><p data-i18n="laterCopy">「あとで」から、いつでも見直す。</p></div>
+    </div>
+  </section>
+
+  <section class="principles wrap" id="principles" aria-labelledby="principles-title">
+    <div class="principles-intro"><h2 id="principles-title" data-i18n="principlesTitle">あなたのリストは、<br>あなたの手に。</h2><a class="inline-link" href="privacy.html" data-local-link><span data-i18n="privacyLink">データとプライバシー</span><span aria-hidden="true">→</span></a></div>
+    <dl class="principles-list"><div><dt data-i18n="localTitle">まず、デバイスに保存。</dt><dd data-i18n="localCopy">アカウントなしで始められます。Mac版は変更履歴と自動バックアップを備え、JSONでも書き出せます。</dd></div><div><dt data-i18n="syncTitle">つなぐ先は、自分で選ぶ。</dt><dd data-i18n="syncCopy">同期は初期状態でオフ。iCloud・Google Driveなどの接続は、使う人が選びます。公開配布に向けて設定を準備中です。</dd></div><div><dt data-i18n="aiTitle">AIは、必要なら外で。</dt><dd data-i18n="aiCopy">アプリ内のAI提案はありません。Mac版の読み取り専用MCPで、自分が接続したAIクライアントへリストを渡せます。</dd></div></dl>
+  </section>
+
+  <section class="download-section" id="download" aria-labelledby="download-title"><div class="wrap download-inner">
+    <div class="download-heading"><img src="assets/dac-icon.png" alt="" class="app-icon" width="88" height="88" loading="lazy"><h2 id="download-title">Divide and Conquer</h2><p class="download-copy" data-i18n="downloadCopy">書き出すところから、始めよう。</p><p class="free-price" data-i18n="priceCopy">無料で使う、個人のためのタスクアプリ。</p></div>
+    <div class="download-options"><article class="download-option"><div><h3>Mac</h3><p data-i18n="macRequirement">Apple Silicon · macOS 13.5以降</p></div><a class="store-link" data-store="mac" aria-disabled="true" data-i18n="storePending">配信準備中</a></article><article class="download-option"><div><h3>iPhone / iPad</h3><p data-i18n="iosRequirement">iOS / iPadOS 16以降 · プレビュー開発中</p></div><a class="store-link" data-store="ios" aria-disabled="true" data-i18n="storePending">配信準備中</a></article><p class="release-note" data-i18n="releaseNote">現在は公開配信に向けたプレビューです。ストア公開後、このページからダウンロードできます。iPhone・iPad版はリストと入力・編集を中心に開発しています。</p><a class="inline-link" href="#demo" data-demo-cta><span data-i18n="tryBrowser">いまはブラウザで体験する</span><span aria-hidden="true">→</span></a></div>
+  </div></section>
+</main>
+<footer class="site-footer wrap"><a class="brand footer-brand" href="index.html" data-local-link>Divide and Conquer</a><p>© <span data-year>2026</span> <span data-publisher>Naoya Toyota</span></p><nav aria-label="関連情報" data-i18n-aria="footerNav"><a href="support.html" data-local-link data-i18n="support">サポート</a><a href="privacy.html" data-local-link data-i18n="privacy">プライバシー</a><a href="assets/CREDITS.md" data-i18n="credits">クレジット</a></nav></footer>
+<dialog class="command-dialog" id="command-dialog" aria-labelledby="command-title"><div class="dialog-heading"><h2 id="command-title" data-i18n="searchCommand">検索・コマンド</h2><button type="button" class="close-dialog" data-close-dialog aria-label="閉じる" data-i18n-aria="close">×</button></div><input id="command-search" type="search" autocomplete="off" spellcheck="false" aria-label="タスクや操作を検索" data-i18n-aria="commandSearch" placeholder="タスクや操作を検索" data-i18n-placeholder="commandSearch"><div class="command-results" id="command-results"></div><p class="command-hint"><kbd>↑</kbd><kbd>↓</kbd> <span data-i18n="select">選択</span><kbd>Enter</kbd> <span data-i18n="execute">実行</span><kbd>Esc</kbd> <span data-i18n="close">閉じる</span></p></dialog>
+<dialog class="review-dialog" id="review-dialog" aria-labelledby="review-title"><div class="dialog-heading"><h2 id="review-title" data-i18n="reviewTitle">今日の仕事を振り返る</h2><button type="button" class="close-dialog" data-close-dialog aria-label="閉じる" data-i18n-aria="close">×</button></div><div id="review-content"></div><div class="review-actions"><button type="button" class="button secondary" data-close-dialog data-i18n="cancel">キャンセル</button><button type="button" class="button primary" data-confirm-finish data-i18n="finishDay">今日を終える</button></div></dialog>
+</body>
+</html>
